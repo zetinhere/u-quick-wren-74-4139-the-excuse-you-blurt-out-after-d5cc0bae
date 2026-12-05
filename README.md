@@ -5,14 +5,18 @@
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae/{owner}/{repo}/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
 
 The excuse a developer blurts out in the first second after deleting the
-production database — one line, 119 characters:
+production database — one line, 109 characters:
 
-> In my defence, staging and prod had the same password, the same schema,
-> and — until thirty seconds ago — the same data.
+> Good news: the replica is still up. Bad news: it's now faithfully
+> replicating an empty database in real time.
 
-The joke is a list of three things staging and prod shared, where the third
-is only true until thirty seconds ago: the excuse confesses the mistake
-while pretending it is a defence.
+The joke is a good-news / bad-news blurt: the replica survived, and it is
+doing its job perfectly — faithfully replicating an empty database, in
+real time. The program holds a shortlist of six candidate excuses, scores
+each against the judge's published brief (on-topic, surprise, real voice,
+dev texture, complete in the line), and writes the winner. The previous
+staging/prod line stays in the shortlist as the runner-up, one point
+behind.
 
 ## Run it
 
