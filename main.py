@@ -36,7 +36,12 @@ CANDIDATES = [
     (
         "Good news: the replica is still up. Bad news: it's now "
         "faithfully replicating an empty database in real time.",
-        (5, 5, 4, 5, 5),  # the winner: the replica did its job perfectly
+        # Winner (72/75): surprise 5 -- the "good news" IS the disaster,
+        # the replica succeeding is the punchline; texture 5 -- replica
+        # and real-time replication are the trade's own details; voice 4,
+        # not 5 -- the phrasing is a touch too polished for a genuine
+        # first-second blurt, but the good-news/bad-news setup earns it.
+        (5, 5, 4, 5, 5),
     ),
     (
         "In my defence, staging and prod had the same password, "
